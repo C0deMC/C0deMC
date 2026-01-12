@@ -62,14 +62,15 @@ _In Progress_
 - HTML & CSS  
 - Microsoft Access  
 - Operating Systems  
-- SQL  
-
-**To Be Completed:**
+- SQL
 - Computer Networks  
 - Internet Networking and Security  
 - Unix  
-- Web Programming with PHP & MySQL    
+- Web Programming with PHP & MySQL
 
+**To Be Completed:**
+- Digital Forensics
+- Information Systems Disaster Recovery
 ---
 
 ## 🛠️ Experience
