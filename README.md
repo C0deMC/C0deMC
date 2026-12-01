@@ -148,8 +148,11 @@ This project provides a comprehensive guide to understanding, creating, and conf
 
 ## 📜 Certifications
 
+**Passed:**
+- ✅ CompTIA A+ Core 1
+
 **In Progress:**
-- CompTIA A+ — Core 1 passed; Core 2 in progress
+- CompTIA A+ Core 2
 
 **Planned:**
 
